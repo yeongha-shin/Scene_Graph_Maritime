@@ -6,9 +6,11 @@
 
 
 # Build 
+```
 source /opt/ros/galactic/setup.bash
 colcon build --merge-install
 source install/setup.bash
+```
 
 # Run
 1. Team loading
@@ -46,3 +48,4 @@ https://app.gazebosim.org/
 https://free3d.com/3d-models
 https://www.fab.com/category
 https://sketchfab.com/3d-models (fbx to obj, mtl) 
+https://sketchfab.com/3d-models/cargo-vessel-ca55e4c9c25f46e0826ce328df8ef96c (boat collection)
